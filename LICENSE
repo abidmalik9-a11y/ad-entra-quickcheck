@@ -1,0 +1,19 @@
+AD & Entra QuickCheck - Free-to-run License
+
+Copyright (c) 2026 Cloud AlBarshah Technologies. All rights reserved.
+
+Permission is granted to run these scripts, unmodified, against Active
+Directory and Microsoft Entra ID environments that you own or are
+authorised in writing to assess.
+
+You may NOT, without prior written permission:
+  - copy, redistribute, republish or fork this code, in whole or in part;
+  - modify it or build derivative works from it;
+  - include it in any product, tool, service or report, free or paid;
+  - use it to deliver paid assessments for third parties.
+
+THE SCRIPTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. They perform
+read-only queries, but you are responsible for running them only where you
+have authorisation.
+
+Contact: cloud-abt.ae
